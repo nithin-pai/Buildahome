@@ -1,0 +1,59 @@
+{
+  "reportMetaData": {
+    "projectName": "Sharma Residence",
+    "generatedOn": "2026-02-27",
+    "plotDimensions": "40ft x 60ft",
+    "facingDirection": "East",
+    "trueNorthOffset": "+12 degrees"
+  },
+  "scoreSummary": {
+    "totalScore": 85,
+    "maxScore": 100,
+    "grade": "B+",
+    "verdict": "Highly Vastu Compliant with minor adjustments needed."
+  },
+  "visualAssets": {
+    "floorplanImageBase64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgA...", 
+    "gridOverlayBase64": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgA..."
+  },
+  "roomAnalysis": [
+    {
+      "roomName": "Kitchen",
+      "placedZone": "South-East (Agni)",
+      "status": "Excellent",
+      "impact": "Promotes health and financial stability.",
+      "scoreContribution": "+10",
+      "remediesNeeded": false,
+      "remedyList": []
+    },
+    {
+      "roomName": "Master Bedroom",
+      "placedZone": "North-West (Vayavya)",
+      "status": "Average",
+      "impact": "Acceptable, but can cause instability or frequent travel for the head of the family.",
+      "scoreContribution": "-5",
+      "remediesNeeded": true,
+      "remedyList": [
+        "Paint walls in light grey or white.",
+        "Ensure the bed is placed in the South-West corner of this specific room.",
+        "Avoid keeping water elements (like aquariums) here."
+      ]
+    },
+    {
+      "roomName": "Underground Water Tank",
+      "placedZone": "South-West (Nairutya)",
+      "status": "Critical Flaw",
+      "impact": "Severe structural and financial drain. South-West must be elevated and heavy.",
+      "scoreContribution": "-25",
+      "remediesNeeded": true,
+      "remedyList": [
+        "IMMEDIATE ACTION: Relocate the water tank to the North-East or North.",
+        "If impossible to move, paint the tank lid yellow and place a Vastu lead pyramid nearby."
+      ]
+    }
+  ],
+  "structuralChecks": {
+    "brahmasthanClear": true,
+    "cutCorners": ["South-West corner is slightly extended"]
+  }
+}
